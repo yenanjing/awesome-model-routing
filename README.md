@@ -70,6 +70,7 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 | [**apache/apisix**](https://github.com/apache/apisix) | 17,416 | `Lua` | The Cloud-Native API Gateway and AI Gateway |
 | [**liketrek/TREK**](https://github.com/liketrek/TREK) | 16,239 | `TypeScript` | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, of... |
 | [**gamedev-skills/awesome-gamedev-agent-skills**](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 14,163 | `Python` | Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Pha... |
+| [**iunera/ypipe**](https://github.com/iunera/ypipe) | 15 | `Java` | Self-hosted KnowledgePipe Context and MCP gateway for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction |
 | [**Edge0-AI/Edge0**](https://github.com/Edge0-AI/Edge0) | 11,874 | `C++` | Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that pr... |
 | [**TykTechnologies/tyk**](https://github.com/TykTechnologies/tyk) | 10,910 | `Go` | Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol) |
 | [**maximhq/bifrost**](https://github.com/maximhq/bifrost) | 10,322 | `Go` | Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-co... |
