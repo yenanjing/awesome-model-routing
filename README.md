@@ -145,6 +145,7 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 | [**beizhu-1209/AIHelms**](https://github.com/beizhu-1209/AIHelms) | 1,049 | `Python` | 企业级 AI 资源纳管平台，提供统一 AI网关、Token调度能力，纳管 OpenAI、Azure、Claude、DeepSeek 等主流模型，并支持 MCP 工具与 Skill 的集中注册分发。具备内外双轨定价、成本归因、统一身份认... |
 | [**Alice-Marx/dsh-model-router**](https://github.com/Alice-Marx/dsh-model-router) | 1,038 | `JavaScript` | Model Router and Bot plugin for DeepSeek Harness |
 | [**Azure-Samples/AI-Gateway**](https://github.com/Azure-Samples/AI-Gateway) | 1,020 | `Jupyter Notebook` | Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft ... |
+| [**iunera/ypipe**](https://github.com/iunera/ypipe) | 15 | `Java` | Self-hosted KnowledgePipe Context and MCP gateway for multi-tenant RAG, knowledge graphs, and deterministic PII/secret redaction |
 
 ---
 
