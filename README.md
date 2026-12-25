@@ -153,6 +153,7 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 | [**Alice-Marx/dsh-model-router**](https://github.com/Alice-Marx/dsh-model-router) | 1,038 | `JavaScript` | Model Router and Bot plugin for DeepSeek Harness |
 | [**Azure-Samples/AI-Gateway**](https://github.com/Azure-Samples/AI-Gateway) | 1,019 | `Jupyter Notebook` | Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft ... |
 | [**hex/claude-council**](https://github.com/hex/claude-council) | 1,010 | `Shell` | Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini,... |
+| [**AL-Global-Org/martllm-claude-plugin**](https://github.com/AL-Global-Org/martllm-claude-plugin) | 0 | `Shell` | Claude Code plugin for MartLLM: image, video, music and speech models on one prepaid key, with the per-call price quoted first. Ships the MCP server config. |
 
 ---
 
