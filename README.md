@@ -4,9 +4,9 @@
 
   [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
   ![GitHub stars](https://img.shields.io/github/stars/yenanjing/awesome-model-routing?style=flat-square)
-  ![Last Updated](https://img.shields.io/badge/last%20updated-2026-12-24-blue?style=flat-square)
+  ![Last Updated](https://img.shields.io/badge/last%20updated-2026-12-25-blue?style=flat-square)
 
-  <p>Collected <strong>141</strong> repositories with <strong>1,000+</strong> stars across <strong>8</strong> categories.</p>
+  <p>Collected <strong>144</strong> repositories with <strong>1,000+</strong> stars across <strong>8</strong> categories.</p>
 </div>
 
 ---
@@ -34,7 +34,7 @@ Model routing is a critical infrastructure pattern for modern AI applications. I
 This list covers the full spectrum: from smart routers that choose the optimal model per request, to high-performance inference engines, to unified gateways that provide a single endpoint for 100+ LLM APIs.
 
 > **Criteria**: Repositories with 1,000+ stars, actively maintained, related to model routing.
-> Last updated: 2026-12-24
+> Last updated: 2026-12-25
 
 ---
 
@@ -44,14 +44,14 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | 96,073 | `TypeScript` | ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smar... |
-| [**tashfeenahmed/freellmapi**](https://github.com/tashfeenahmed/freellmapi) | 68,590 | `TypeScript` | 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus a... |
-| [**justlovemaki/AIClient2API**](https://github.com/justlovemaki/AIClient2API) | 9,060 | `JavaScript` | Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude, and custom providers. Sup... |
-| [**BlockRunAI/ClawRouter**](https://github.com/BlockRunAI/ClawRouter) | 6,675 | `TypeScript` | The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC p... |
-| [**lm-sys/RouteLLM**](https://github.com/lm-sys/RouteLLM) | 5,800 | `Python` | A framework for serving and evaluating LLM routers - save LLM costs without compromising quality |
-| [**Continuum-AI-Corp/OrcaRouter-Lite**](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | 4,196 | `Python` | Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more adva... |
-| [**ENTERPILOT/GoModel**](https://github.com/ENTERPILOT/GoModel) | 1,494 | `Go` | AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, ... |
-| [**nejib1/Free-LLM**](https://github.com/nejib1/Free-LLM) | 1,447 | `JavaScript` | 85 free LLM API providers & 490+ free models — free AI API keys with rate limits & no-card options, verified daily. G... |
+| [**cheaper-inference/OmniRoute**](https://github.com/cheaper-inference/OmniRoute) | 96,330 | `TypeScript` | ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smar... |
+| [**tashfeenahmed/freellmapi**](https://github.com/tashfeenahmed/freellmapi) | 68,907 | `TypeScript` | 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus a... |
+| [**justlovemaki/AIClient2API**](https://github.com/justlovemaki/AIClient2API) | 9,062 | `JavaScript` | Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude, and custom providers. Sup... |
+| [**BlockRunAI/ClawRouter**](https://github.com/BlockRunAI/ClawRouter) | 6,677 | `TypeScript` | The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC p... |
+| [**lm-sys/RouteLLM**](https://github.com/lm-sys/RouteLLM) | 5,805 | `Python` | A framework for serving and evaluating LLM routers - save LLM costs without compromising quality |
+| [**Continuum-AI-Corp/OrcaRouter-Lite**](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | 4,241 | `Python` | Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more adva... |
+| [**ENTERPILOT/GoModel**](https://github.com/ENTERPILOT/GoModel) | 1,496 | `Go` | AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, ... |
+| [**nejib1/Free-LLM**](https://github.com/nejib1/Free-LLM) | 1,454 | `JavaScript` | 85 free LLM API providers & 490+ free models — free AI API keys with rate limits & no-card options, verified daily. G... |
 
 ---
 
@@ -61,96 +61,98 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**Ebony-Vinyl/dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 101,525 | `JavaScript` | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170... |
-| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) | 65,713 | `Python` | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost ... |
-| [**yetone/magpie**](https://github.com/yetone/magpie) | 51,913 | `Go` | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any age... |
-| [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) | 46,758 | `PowerShell` | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-de... |
-| [**Kong/kong**](https://github.com/Kong/kong) | 44,544 | `Lua` | 🦍 The API and AI Gateway |
-| [**decolua/9router**](https://github.com/decolua/9router) | 33,649 | `JavaScript` | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini v... |
-| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) | 24,382 | `TypeScript` | Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps,... |
-| [**apache/apisix**](https://github.com/apache/apisix) | 17,472 | `Lua` | The Cloud-Native API Gateway and AI Gateway |
-| [**liketrek/TREK**](https://github.com/liketrek/TREK) | 16,567 | `TypeScript` | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, of... |
+| [**Ebony-Vinyl/dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 101,788 | `JavaScript` | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170... |
+| [**BerriAI/litellm**](https://github.com/BerriAI/litellm) | 65,969 | `Python` | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost ... |
+| [**yetone/magpie**](https://github.com/yetone/magpie) | 52,228 | `Go` | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any age... |
+| [**zhaoxuya520/reverse-skill**](https://github.com/zhaoxuya520/reverse-skill) | 46,811 | `PowerShell` | Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-de... |
+| [**Kong/kong**](https://github.com/Kong/kong) | 44,548 | `Lua` | 🦍 The API and AI Gateway |
+| [**decolua/9router**](https://github.com/decolua/9router) | 33,675 | `JavaScript` | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini v... |
+| [**fosrl/pangolin**](https://github.com/fosrl/pangolin) | 24,397 | `TypeScript` | Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps,... |
+| [**apache/apisix**](https://github.com/apache/apisix) | 17,474 | `Lua` | The Cloud-Native API Gateway and AI Gateway |
+| [**liketrek/TREK**](https://github.com/liketrek/TREK) | 16,586 | `TypeScript` | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, of... |
 | [**TykTechnologies/tyk**](https://github.com/TykTechnologies/tyk) | 10,916 | `Go` | Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol) |
-| [**maximhq/bifrost**](https://github.com/maximhq/bifrost) | 10,652 | `Go` | Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-co... |
-| [**higress-group/higress**](https://github.com/higress-group/higress) | 10,036 | `Go` | 🤖 AI Gateway \| AI Native API Gateway |
-| [**Edge0-AI/Edge0**](https://github.com/Edge0-AI/Edge0) | 9,725 | `C++` | Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that pr... |
-| [**mnfst/llm-gateway**](https://github.com/mnfst/llm-gateway) | 7,723 | `TypeScript` | Open Source LLM Gateway 🦚 |
-| [**tbphp/gpt-load**](https://github.com/tbphp/gpt-load) | 7,276 | `Go` | Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, f... |
-| [**agentgateway/agentgateway**](https://github.com/agentgateway/agentgateway) | 7,035 | `Rust` | Next Generation Agentic Proxy for AI Agents and MCP servers |
-| [**weave-os/router**](https://github.com/weave-os/router) | 6,527 | `Go` | Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endp... |
-| [**oomol-lab/open-connector**](https://github.com/oomol-lab/open-connector) | 6,450 | `TypeScript` | Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. |
-| [**kgateway-dev/kgateway**](https://github.com/kgateway-dev/kgateway) | 5,785 | `Go` | The Cloud-Native API Gateway and AI Gateway |
-| [**looplj/axonhub**](https://github.com/looplj/axonhub) | 5,568 | `Go` | ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-e... |
-| [**AgnesAI-Labs/AgnesAI-Models**](https://github.com/AgnesAI-Labs/AgnesAI-Models) | 5,311 | `N/A` | Official Agnes AI gateway and model catalog for OpenAI-compatible text, image, video, and agent workflows. |
-| [**NateBJones-Projects/OB1**](https://github.com/NateBJones-Projects/OB1) | 4,831 | `TypeScript` | Open Brain — The infrastructure layer for your thinking. One database, one AI gateway, one chat channel — any AI plug... |
+| [**maximhq/bifrost**](https://github.com/maximhq/bifrost) | 10,671 | `Go` | Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-co... |
+| [**higress-group/higress**](https://github.com/higress-group/higress) | 10,037 | `Go` | 🤖 AI Gateway \| AI Native API Gateway |
+| [**Edge0-AI/Edge0**](https://github.com/Edge0-AI/Edge0) | 9,896 | `C++` | Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that pr... |
+| [**mnfst/llm-gateway**](https://github.com/mnfst/llm-gateway) | 7,724 | `TypeScript` | Open Source LLM Gateway 🦚 |
+| [**tbphp/gpt-load**](https://github.com/tbphp/gpt-load) | 7,277 | `Go` | Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, f... |
+| [**agentgateway/agentgateway**](https://github.com/agentgateway/agentgateway) | 7,047 | `Rust` | Next Generation Agentic Proxy for AI Agents and MCP servers |
+| [**weave-os/router**](https://github.com/weave-os/router) | 6,531 | `Go` | Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endp... |
+| [**oomol-lab/open-connector**](https://github.com/oomol-lab/open-connector) | 6,455 | `TypeScript` | Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. |
+| [**kgateway-dev/kgateway**](https://github.com/kgateway-dev/kgateway) | 5,793 | `Go` | The Cloud-Native API Gateway and AI Gateway |
+| [**looplj/axonhub**](https://github.com/looplj/axonhub) | 5,573 | `Go` | ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-e... |
+| [**future-agi/future-agi**](https://github.com/future-agi/future-agi) | 5,573 | `Python` | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Ev... |
+| [**AgnesAI-Labs/AgnesAI-Models**](https://github.com/AgnesAI-Labs/AgnesAI-Models) | 5,312 | `N/A` | Official Agnes AI gateway and model catalog for OpenAI-compatible text, image, video, and agent workflows. |
+| [**NateBJones-Projects/OB1**](https://github.com/NateBJones-Projects/OB1) | 4,832 | `TypeScript` | Open Brain — The infrastructure layer for your thinking. One database, one AI gateway, one chat channel — any AI plug... |
 | [**cerbos/cerbos**](https://github.com/cerbos/cerbos) | 4,700 | `Go` | Cerbos is an open-core authorization management platform for authorizing every identity and governing every action ac... |
-| [**elliothux/open-compute**](https://github.com/elliothux/open-compute) | 4,582 | `Rust` | Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vector... |
-| [**future-agi/future-agi**](https://github.com/future-agi/future-agi) | 4,486 | `Python` | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Ev... |
-| [**octelium/octelium**](https://github.com/octelium/octelium) | 4,294 | `Go` | A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA... |
-| [**aimod-cc/Agent2API**](https://github.com/aimod-cc/Agent2API) | 4,105 | `Rust` | Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one b... |
-| [**yvgude/lean-ctx**](https://github.com/yvgude/lean-ctx) | 4,009 | `Rust` | LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local ... |
+| [**elliothux/open-compute**](https://github.com/elliothux/open-compute) | 4,579 | `Rust` | Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vector... |
+| [**octelium/octelium**](https://github.com/octelium/octelium) | 4,300 | `Go` | A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA... |
+| [**aimod-cc/Agent2API**](https://github.com/aimod-cc/Agent2API) | 4,131 | `Rust` | Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI clients through one b... |
+| [**yvgude/lean-ctx**](https://github.com/yvgude/lean-ctx) | 4,061 | `Rust` | LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local ... |
 | [**duolahypercho/codex-router**](https://github.com/duolahypercho/codex-router) | 4,001 | `JavaScript` | External-model router for Codex with guided Kimi OAuth/API, DeepSeek, safe migration, and rollback. |
 | [**NVIDIA-NeMo/Switchyard**](https://github.com/NVIDIA-NeMo/Switchyard) | 3,930 | `Rust` | Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthrop... |
-| [**nextlevelbuilder/goclaw**](https://github.com/nextlevelbuilder/goclaw) | 3,746 | `Go` | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. De... |
+| [**nextlevelbuilder/goclaw**](https://github.com/nextlevelbuilder/goclaw) | 3,748 | `Go` | GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. De... |
 | [**edison7009/EchoBird**](https://github.com/edison7009/EchoBird) | 3,642 | `TypeScript` | All-in-one AI desktop app: one-click install for Claude Code, Codex CLI, DeepSeek and more, manage AI accounts and qu... |
-| [**cirosantilli/china-dictatorship**](https://github.com/cirosantilli/china-dictatorship) | 3,420 | `HTML` | 反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法... |
-| [**ulab-uiuc/LLMRouter**](https://github.com/ulab-uiuc/LLMRouter) | 3,136 | `Python` | LLMRouter: An Open-Source Library for LLM Routing |
+| [**cirosantilli/china-dictatorship**](https://github.com/cirosantilli/china-dictatorship) | 3,422 | `HTML` | 反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法... |
+| [**ulab-uiuc/LLMRouter**](https://github.com/ulab-uiuc/LLMRouter) | 3,139 | `Python` | LLMRouter: An Open-Source Library for LLM Routing |
 | [**motiful/cc-gateway**](https://github.com/motiful/cc-gateway) | 3,097 | `TypeScript` | AI API identity gateway — reverse proxy that normalizes device fingerprints and telemetry for privacy-preserving API ... |
-| [**supercorp-ai/supergateway**](https://github.com/supercorp-ai/supergateway) | 3,095 | `TypeScript` | MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP serv... |
+| [**supercorp-ai/supergateway**](https://github.com/supercorp-ai/supergateway) | 3,097 | `TypeScript` | MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP serv... |
 | [**fuxicodex/Fuxi**](https://github.com/fuxicodex/Fuxi) | 3,035 | `Python` | FuXi is a fast, self-contained AI coding agent that lives in your terminal — edit code, run commands, and drive tools... |
-| [**kaitranntt/ccs**](https://github.com/kaitranntt/ccs) | 2,923 | `TypeScript` | Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboa... |
-| [**bestruirui/octopus**](https://github.com/bestruirui/octopus) | 2,766 | `TypeScript` | One Hub All LLMs For You \| 为个人打造的 LLM API 聚合网关 |
-| [**Draculabo/AntigravityManager**](https://github.com/Draculabo/AntigravityManager) | 2,721 | `TypeScript` | Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including ... |
+| [**kaitranntt/ccs**](https://github.com/kaitranntt/ccs) | 2,927 | `TypeScript` | Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboa... |
+| [**bestruirui/octopus**](https://github.com/bestruirui/octopus) | 2,765 | `TypeScript` | One Hub All LLMs For You \| 为个人打造的 LLM API 聚合网关 |
+| [**Draculabo/AntigravityManager**](https://github.com/Draculabo/AntigravityManager) | 2,724 | `TypeScript` | Antigravity Manager is a desktop application for managing the Google accounts used by Antigravity clients (including ... |
 | [**krakend/krakend-ce**](https://github.com/krakend/krakend-ce) | 2,714 | `Go` | KrakenD Community Edition: High-performance, stateless, declarative, API Gateway written in Go. |
 | [**butterbase-ai/butterbase**](https://github.com/butterbase-ai/butterbase) | 2,706 | `TypeScript` | Open-source backend-as-a-service. Postgres, auth, storage, functions, AI gateway, MCP. |
-| [**theagentrouter/agent-router**](https://github.com/theagentrouter/agent-router) | 2,556 | `Go` | Manages Unified Access to Generative AI Services built on Envoy Gateway |
+| [**theagentrouter/agent-router**](https://github.com/theagentrouter/agent-router) | 2,562 | `Go` | Manages Unified Access to Generative AI Services built on Envoy Gateway |
 | [**techa03/goodsKill**](https://github.com/techa03/goodsKill) | 2,464 | `Java` | 🐎基于SpringCloud 2025.x + Dubbo 3.x + AI构建的模拟秒杀微服务项目，集成了Elasticsearch🔍、Gateway、Mybatis-Plus、Sharding-JDBC等常用开源组件 |
-| [**martin-ger/esp32_nat_router**](https://github.com/martin-ger/esp32_nat_router) | 2,373 | `C` | An AI-enabled NAT Router/Firewall for the ESP32 |
-| [**gege-circle/.github**](https://github.com/gege-circle/.github) | 2,174 | `N/A` | 这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place fo... |
+| [**martin-ger/esp32_nat_router**](https://github.com/martin-ger/esp32_nat_router) | 2,375 | `C` | An AI-enabled NAT Router/Firewall for the ESP32 |
+| [**gege-circle/.github**](https://github.com/gege-circle/.github) | 2,177 | `N/A` | 这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place fo... |
 | [**crshdn/mission-control**](https://github.com/crshdn/mission-control) | 2,169 | `TypeScript` | The world's first Autonomous Product Engine (APE): AI agents research your market, generate features, and ship code a... |
-| [**open-compress/claw-compactor**](https://github.com/open-compress/claw-compactor) | 1,985 | `Python` | 14-stage Fusion Pipeline for LLM token compression — reversible compression, AST-aware code analysis, intelligent con... |
-| [**TimefoldAI/timefold-solver**](https://github.com/TimefoldAI/timefold-solver) | 1,907 | `Java` | The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, ... |
-| [**NVIDIA/Personal-AI-Router**](https://github.com/NVIDIA/Personal-AI-Router) | 1,858 | `Go` | Router that virtually distributes inference across connected devices in the home. |
+| [**open-compress/claw-compactor**](https://github.com/open-compress/claw-compactor) | 1,986 | `Python` | 14-stage Fusion Pipeline for LLM token compression — reversible compression, AST-aware code analysis, intelligent con... |
+| [**TimefoldAI/timefold-solver**](https://github.com/TimefoldAI/timefold-solver) | 1,908 | `Java` | The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, ... |
+| [**NVIDIA/Personal-AI-Router**](https://github.com/NVIDIA/Personal-AI-Router) | 1,861 | `Go` | Router that virtually distributes inference across connected devices in the home. |
 | [**APIParkLab/APIPark**](https://github.com/APIParkLab/APIPark) | 1,826 | `TypeScript` | Cloud native, ultra-high performance AI&API gateway, LLM API management, distribution system, open platform, supporti... |
 | [**vercel-labs/coding-agent-template**](https://github.com/vercel-labs/coding-agent-template) | 1,802 | `TypeScript` | Multi-agent AI coding platform powered by Vercel Sandbox and AI Gateway |
-| [**theopenco/llmgateway**](https://github.com/theopenco/llmgateway) | 1,794 | `TypeScript` | Route, manage, and analyze your LLM requests across multiple providers with a unified API interface. |
-| [**mithun50/openclaw-termux**](https://github.com/mithun50/openclaw-termux) | 1,768 | `Dart` | Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup.... |
+| [**theopenco/llmgateway**](https://github.com/theopenco/llmgateway) | 1,795 | `TypeScript` | Route, manage, and analyze your LLM requests across multiple providers with a unified API interface. |
+| [**mithun50/openclaw-termux**](https://github.com/mithun50/openclaw-termux) | 1,770 | `Dart` | Run OpenClaw AI Gateway on Android — standalone Flutter app with built-in terminal, web dashboard, and one-tap setup.... |
 | [**Safe3/uusec-waf**](https://github.com/Safe3/uusec-waf) | 1,727 | `Shell` | Industry-leading free, high-performance, AI and semantic technology Web Application Firewall and API Security Gateway... |
-| [**zyycn/codex-proxy-rs**](https://github.com/zyycn/codex-proxy-rs) | 1,714 | `Rust` | 基于 Rust 的低风控、高性能、自托管多账号透明代理网关 |
+| [**zyycn/codex-proxy-rs**](https://github.com/zyycn/codex-proxy-rs) | 1,726 | `Rust` | 基于 Rust 的低风控、高性能、自托管多账号透明代理网关 |
 | [**awtkns/fastapi-crudrouter**](https://github.com/awtkns/fastapi-crudrouter) | 1,696 | `Python` | A dynamic FastAPI router that automatically creates CRUD routes for your models |
-| [**DEEIX-AI/DEEIX-Chat**](https://github.com/DEEIX-AI/DEEIX-Chat) | 1,672 | `Go` | An enterprise AI workspace for model routing, multimodal chat, files, tools, billing, identity, and operations. |
-| [**respanai/respan-gateway**](https://github.com/respanai/respan-gateway) | 1,626 | `Rust` | Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any mode... |
-| [**ASCIT31/Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) | 1,614 | `Python` | Open-source autonomous AI penetration testing. 50 specialist agents across web, API, cloud, Active Directory, Kuberne... |
-| [**Anil-matcha/Uncensored-AI-API**](https://github.com/Anil-matcha/Uncensored-AI-API) | 1,538 | `N/A` | Uncensored AI API guide for Muapi's abliterated LLMs: 21 endpoints, examples, model notes, pricing and integrations. |
-| [**astaxie/TokenHub**](https://github.com/astaxie/TokenHub) | 1,496 | `Go` | TokenHub gives enterprises a private gateway to unify AI model access and governance, making every request controllab... |
+| [**DEEIX-AI/DEEIX-Chat**](https://github.com/DEEIX-AI/DEEIX-Chat) | 1,673 | `Go` | An enterprise AI workspace for model routing, multimodal chat, files, tools, billing, identity, and operations. |
+| [**respanai/respan-gateway**](https://github.com/respanai/respan-gateway) | 1,627 | `Rust` | Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any mode... |
+| [**ASCIT31/Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) | 1,621 | `Python` | Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes... |
+| [**Anil-matcha/Uncensored-AI-API**](https://github.com/Anil-matcha/Uncensored-AI-API) | 1,537 | `N/A` | Uncensored AI API guide for Muapi's abliterated LLMs: 21 endpoints, examples, model notes, pricing and integrations. |
+| [**astaxie/TokenHub**](https://github.com/astaxie/TokenHub) | 1,497 | `Go` | TokenHub gives enterprises a private gateway to unify AI model access and governance, making every request controllab... |
 | [**Paritok-official/paritok-4b-v1**](https://github.com/Paritok-official/paritok-4b-v1) | 1,422 | `Python` | Non-destructive compression gateway for AI coding agents. Cuts token bills 25% on turn 1 to past 85% in long or satur... |
 | [**kerpopule/hermes-jev-skills**](https://github.com/kerpopule/hermes-jev-skills) | 1,410 | `Python` | Jev-powered model routing, memory, compaction, skill selection, computer and browser use for Hermes agents (also Clau... |
 | [**wouterkool/attention-learn-to-route**](https://github.com/wouterkool/attention-learn-to-route) | 1,391 | `Jupyter Notebook` | Attention based model for learning to solve different routing problems |
-| [**chubbyguan/chubbyskills**](https://github.com/chubbyguan/chubbyskills) | 1,389 | `Python` | 把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP... |
+| [**chubbyguan/chubbyskills**](https://github.com/chubbyguan/chubbyskills) | 1,390 | `Python` | 把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP... |
 | [**ntegrals/10x**](https://github.com/ntegrals/10x) | 1,373 | `TypeScript` | ⚡️ 10x - Up to 20x faster AI coding with multi-step Superpowers. Open-source agent with smart model routing, BYOK, fu... |
-| [**wang2122/sprix-sage-router**](https://github.com/wang2122/sprix-sage-router) | 1,370 | `Python` | Sprix AI at 屿智同行 — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks. |
-| [**zexadev/gemini-web2api-go**](https://github.com/zexadev/gemini-web2api-go) | 1,360 | `Go` | Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cooki... |
+| [**zexadev/gemini-web2api-go**](https://github.com/zexadev/gemini-web2api-go) | 1,368 | `Go` | Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cooki... |
+| [**wang2122/sprix-sage-router**](https://github.com/wang2122/sprix-sage-router) | 1,364 | `Python` | Sprix AI at 屿智同行 — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks. |
 | [**LiteLLM-Labs/litellm-agent-control-plane**](https://github.com/LiteLLM-Labs/litellm-agent-control-plane) | 1,351 | `Rust` | 1 place to call all your agents - OpenCode, Hermes, Claude Managed Agents, Cursor Agents API, DeepAgents. |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | 1,336 | `Python` | OpenAI-compatible API for Gemini Business with multi-account load balancing and multimodal capabilities (image/video ... |
 | [**kellyvv/PhoneClaw**](https://github.com/kellyvv/PhoneClaw) | 1,314 | `Swift` | PhoneClaw turns phones into local AI agent runtimes with on-device models, native mobile Skills, LiveLand, and option... |
-| [**fatwang2/search2ai**](https://github.com/fatwang2/search2ai) | 1,296 | `TypeScript` | Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, ... |
+| [**fatwang2/search2ai**](https://github.com/fatwang2/search2ai) | 1,298 | `TypeScript` | Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, ... |
 | [**pnoker/iot-dc3**](https://github.com/pnoker/iot-dc3) | 1,278 | `Java` | IoT DC3 — Connect the Physical World to AI. An open-source Industrial IoT Runtime for Physical AI: 36 protocol driver... |
 | [**shadcn-ui/chatbot-template**](https://github.com/shadcn-ui/chatbot-template) | 1,233 | `TypeScript` | A minimal chatbot template built with Next.js, AI SDK, shadcn/ui, shadcn/react, shadcn/typeset. It runs on the Vercel... |
-| [**gotempsh/temps**](https://github.com/gotempsh/temps) | 1,188 | `Rust` | AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with dro... |
-| [**allswebtech/hoprig**](https://github.com/allswebtech/hoprig) | 1,180 | `JavaScript` | Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs ... |
+| [**gotempsh/temps**](https://github.com/gotempsh/temps) | 1,194 | `Rust` | AI-native open-source alternative to Vercel + Sentry + PostHog + Pingdom + Resend + E2B. 440+ CLI operations with dro... |
+| [**allswebtech/hoprig**](https://github.com/allswebtech/hoprig) | 1,179 | `JavaScript` | Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs ... |
 | [**caozhiyuan/copilot-api**](https://github.com/caozhiyuan/copilot-api) | 1,169 | `TypeScript` | Universal local AI gateway & desktop app for Claude Code, Codex, OpenCode, and Antigravity (AGY) — unify GitHub Copil... |
-| [**mozilla-ai/otari**](https://github.com/mozilla-ai/otari) | 1,143 | `Python` | Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking. |
+| [**mozilla-ai/otari**](https://github.com/mozilla-ai/otari) | 1,147 | `Python` | Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking. |
 | [**fsbolero/Bolero**](https://github.com/fsbolero/Bolero) | 1,137 | `F#` | Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloa... |
-| [**Betelgeuse-AI/Betelgeuse**](https://github.com/Betelgeuse-AI/Betelgeuse) | 1,117 | `C++` | A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and lo... |
-| [**sherwinvishesh/Intelligent-Model-Router**](https://github.com/sherwinvishesh/Intelligent-Model-Router) | 1,105 | `Python` | Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sen... |
-| [**agentic-community/mcp-gateway-registry**](https://github.com/agentic-community/mcp-gateway-registry) | 1,105 | `Python` | Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynam... |
-| [**w8123/EnterpriseAgentFramework**](https://github.com/w8123/EnterpriseAgentFramework) | 1,098 | `Java` | ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。S... |
+| [**Betelgeuse-AI/Betelgeuse**](https://github.com/Betelgeuse-AI/Betelgeuse) | 1,137 | `C++` | A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and lo... |
+| [**w8123/EnterpriseAgentFramework**](https://github.com/w8123/EnterpriseAgentFramework) | 1,116 | `Java` | ReachAI · 面向企业（ERP/CRM/OA等业务系统）的开源智能体开发底座。提供六语言 SDK 与前端页面操控组件，让 AI 按员工权限查数据、操作页面、办业务，支持 Workflow 编排、流程进化、写操作审批与运营监管。S... |
+| [**agentic-community/mcp-gateway-registry**](https://github.com/agentic-community/mcp-gateway-registry) | 1,106 | `Python` | Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynam... |
+| [**sherwinvishesh/Intelligent-Model-Router**](https://github.com/sherwinvishesh/Intelligent-Model-Router) | 1,103 | `Python` | Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sen... |
 | [**kittors/CliRelay**](https://github.com/kittors/CliRelay) | 1,087 | `Go` | Self-hosted AI gateway for coding CLIs — one OpenAI/Claude/Gemini/Codex-compatible endpoint, with a multi-tenant web ... |
+| [**modelgo/dsh-modelgo-provider**](https://github.com/modelgo/dsh-modelgo-provider) | 1,065 | `JavaScript` | ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key. |
+| [**rasonyang/ai-native-callcenter**](https://github.com/rasonyang/ai-native-callcenter) | 1,056 | `Go` | Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; hum... |
 | [**beizhu-1209/AIHelms**](https://github.com/beizhu-1209/AIHelms) | 1,050 | `Python` | 企业级 AI 资源纳管平台，提供统一 AI网关、Token调度能力，纳管 OpenAI、Azure、Claude、DeepSeek 等主流模型，并支持 MCP 工具与 Skill 的集中注册分发。具备内外双轨定价、成本归因、统一身份认... |
-| [**rasonyang/ai-native-callcenter**](https://github.com/rasonyang/ai-native-callcenter) | 1,044 | `Go` | Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; hum... |
 | [**Alice-Marx/dsh-model-router**](https://github.com/Alice-Marx/dsh-model-router) | 1,038 | `JavaScript` | Model Router and Bot plugin for DeepSeek Harness |
+| [**huizhi-ai/AI-IAM**](https://github.com/huizhi-ai/AI-IAM) | 1,034 | `Java` | Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APIS... |
 | [**Azure-Samples/AI-Gateway**](https://github.com/Azure-Samples/AI-Gateway) | 1,021 | `Jupyter Notebook` | Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft ... |
-| [**hex/claude-council**](https://github.com/hex/claude-council) | 1,007 | `Shell` | Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini,... |
+| [**hex/claude-council**](https://github.com/hex/claude-council) | 1,009 | `Shell` | Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini,... |
 
 ---
 
@@ -160,10 +162,11 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**QuantumNous/new-api**](https://github.com/QuantumNous/new-api) | 54,154 | `Go` | Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, acce... |
-| [**lidge-jun/opencodex**](https://github.com/lidge-jun/opencodex) | 19,203 | `TypeScript` | Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with ... |
-| [**Portkey-AI/gateway**](https://github.com/Portkey-AI/gateway) | 13,557 | `TypeScript` | A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly ... |
+| [**QuantumNous/new-api**](https://github.com/QuantumNous/new-api) | 54,217 | `Go` | Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, acce... |
+| [**lidge-jun/opencodex**](https://github.com/lidge-jun/opencodex) | 19,212 | `TypeScript` | Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with ... |
+| [**Portkey-AI/gateway**](https://github.com/Portkey-AI/gateway) | 13,565 | `TypeScript` | A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly ... |
 | [**coaidev/coai**](https://github.com/coaidev/coai) | 9,343 | `TypeScript` | 🚀 Next Gen Multi-tenant AI One-Stop Solution. Builtin Admin & Billing System. Enterprise-Grade Unified LLM Gateway Su... |
+| [**algorithmicsuperintelligence/optillm**](https://github.com/algorithmicsuperintelligence/optillm) | 4,373 | `Python` | OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required |
 
 ---
 
@@ -173,24 +176,24 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**ollama/ollama**](https://github.com/ollama/ollama) | 191,276 | `Go` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| [**vllm-project/vllm**](https://github.com/vllm-project/vllm) | 99,520 | `Python` | A high-throughput and memory-efficient inference and serving engine for LLMs |
-| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | 40,173 | `Python` | SGLang is a high-performance serving framework for large language models and multimodal models. |
-| [**GeeeekExplorer/nano-vllm**](https://github.com/GeeeekExplorer/nano-vllm) | 16,947 | `Python` | Nano vLLM |
-| [**NVIDIA/TensorRT-LLM**](https://github.com/NVIDIA/TensorRT-LLM) | 15,358 | `Python` | TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-... |
-| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,552 | `Python` | A framework for efficient model inference with omni-modality models |
-| [**vllm-project/semantic-router**](https://github.com/vllm-project/semantic-router) | 6,897 | `Go` | An open, programmable decision layer for models and compute. |
-| [**sgl-project/mini-sglang**](https://github.com/sgl-project/mini-sglang) | 5,813 | `Python` | A compact implementation of SGLang, designed to demystify the complexities of modern LLM serving systems. |
-| [**vllm-project/aibrix**](https://github.com/vllm-project/aibrix) | 5,270 | `Go` | Cost-efficient and pluggable Infrastructure components for GenAI inference |
-| [**vllm-project/llm-compressor**](https://github.com/vllm-project/llm-compressor) | 4,056 | `Python` | State-of-the-art LLM compression, built for production inference with vLLM |
-| [**vllm-project/vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | 3,580 | `Python` | Community maintained hardware plugin for vLLM on Huawei Ascend |
-| [**datawhalechina/zero-to-sglang**](https://github.com/datawhalechina/zero-to-sglang) | 2,596 | `Python` | Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then rea... |
-| [**sgl-project/sglang-omni**](https://github.com/sgl-project/sglang-omni) | 2,414 | `Python` | High Performance Serving Runtime For Interactive Super Intelligence System |
+| [**ollama/ollama**](https://github.com/ollama/ollama) | 191,365 | `Go` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| [**vllm-project/vllm**](https://github.com/vllm-project/vllm) | 99,572 | `Python` | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| [**sgl-project/sglang**](https://github.com/sgl-project/sglang) | 40,204 | `Python` | SGLang is a high-performance serving framework for large language models and multimodal models. |
+| [**GeeeekExplorer/nano-vllm**](https://github.com/GeeeekExplorer/nano-vllm) | 16,956 | `Python` | Nano vLLM |
+| [**NVIDIA/TensorRT-LLM**](https://github.com/NVIDIA/TensorRT-LLM) | 15,365 | `Python` | TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-... |
+| [**vllm-project/vllm-omni**](https://github.com/vllm-project/vllm-omni) | 8,579 | `Python` | A framework for efficient model inference with omni-modality models |
+| [**vllm-project/semantic-router**](https://github.com/vllm-project/semantic-router) | 6,922 | `Go` | An open, programmable decision layer for models and compute. |
+| [**sgl-project/mini-sglang**](https://github.com/sgl-project/mini-sglang) | 5,818 | `Python` | A compact implementation of SGLang, designed to demystify the complexities of modern LLM serving systems. |
+| [**vllm-project/aibrix**](https://github.com/vllm-project/aibrix) | 5,272 | `Go` | Cost-efficient and pluggable Infrastructure components for GenAI inference |
+| [**vllm-project/llm-compressor**](https://github.com/vllm-project/llm-compressor) | 4,057 | `Python` | State-of-the-art LLM compression, built for production inference with vLLM |
+| [**vllm-project/vllm-ascend**](https://github.com/vllm-project/vllm-ascend) | 3,591 | `Python` | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| [**datawhalechina/zero-to-sglang**](https://github.com/datawhalechina/zero-to-sglang) | 2,601 | `Python` | Official SGLang x Datawhale course on LLM inference: understand inference, build a mini-sglang from scratch, then rea... |
+| [**sgl-project/sglang-omni**](https://github.com/sgl-project/sglang-omni) | 2,454 | `Python` | High Performance Serving Runtime For Interactive Super Intelligence System |
 | [**vllm-project/guidellm**](https://github.com/vllm-project/guidellm) | 1,875 | `Python` | Evaluate and Enhance Your LLM Deployments for Real-World Inference Needs |
-| [**waybarrios/vllm-mlx**](https://github.com/waybarrios/vllm-mlx) | 1,681 | `Python` | High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batch... |
+| [**waybarrios/vllm-mlx**](https://github.com/waybarrios/vllm-mlx) | 1,685 | `Python` | High-performance OpenAI and Anthropic compatible LLM inference server for Apple Silicon. Native MLX, continuous batch... |
 | [**Ksuriuri/index-tts-vllm**](https://github.com/Ksuriuri/index-tts-vllm) | 1,246 | `Python` | Added vLLM support to IndexTTS for faster inference. |
-| [**jmaczan/tiny-vllm**](https://github.com/jmaczan/tiny-vllm) | 1,228 | `C++` | Build your own high performance LLM inference engine in C++ and CUDA - a smaller version of vLLM |
-| [**vllm-project/speculators**](https://github.com/vllm-project/speculators) | 1,044 | `Python` | A unified library for building, evaluating, and storing speculative decoding algorithms for LLM inference in vLLM |
+| [**jmaczan/tiny-vllm**](https://github.com/jmaczan/tiny-vllm) | 1,230 | `C++` | Build your own high performance LLM inference engine in C++ and CUDA - a smaller version of vLLM |
+| [**vllm-project/speculators**](https://github.com/vllm-project/speculators) | 1,046 | `Python` | A unified library for building, evaluating, and storing speculative decoding algorithms for LLM inference in vLLM |
 
 ---
 
@@ -200,16 +203,16 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**musistudio/claude-code-router**](https://github.com/musistudio/claude-code-router) | 38,702 | `TypeScript` | One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay f... |
-| [**deepset-ai/haystack**](https://github.com/deepset-ai/haystack) | 27,324 | `Python` | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design mod... |
-| [**neuml/txtai**](https://github.com/neuml/txtai) | 13,871 | `Python` | 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows |
+| [**musistudio/claude-code-router**](https://github.com/musistudio/claude-code-router) | 38,710 | `TypeScript` | One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay f... |
+| [**deepset-ai/haystack**](https://github.com/deepset-ai/haystack) | 27,327 | `Python` | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design mod... |
+| [**neuml/txtai**](https://github.com/neuml/txtai) | 13,876 | `Python` | 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows |
 | [**katanemo/plano**](https://github.com/katanemo/plano) | 7,160 | `Rust` | Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestra... |
-| [**IBM/mcp-context-forge**](https://github.com/IBM/mcp-context-forge) | 5,068 | `Python` | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint... |
-| [**archestra-ai/archestra**](https://github.com/archestra-ai/archestra) | 4,507 | `TypeScript` | Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator |
-| [**foryourhealth111-pixel/Vibe-Skills**](https://github.com/foryourhealth111-pixel/Vibe-Skills) | 3,889 | `Python` | Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench w... |
-| [**zhnt/loushang**](https://github.com/zhnt/loushang) | 2,112 | `Python` | AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool govern... |
-| [**DemonDamon/AgenticX**](https://github.com/DemonDamon/AgenticX) | 1,469 | `Python` | A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CL... |
-| [**proinsight-io/crewmeld**](https://github.com/proinsight-io/crewmeld) | 1,287 | `TypeScript` | CrewMeld — Enterprise AI Digital Workforce Platform. Manage AI employees like real team members. Visual SOP orchestra... |
+| [**IBM/mcp-context-forge**](https://github.com/IBM/mcp-context-forge) | 5,075 | `Python` | An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint... |
+| [**archestra-ai/archestra**](https://github.com/archestra-ai/archestra) | 4,509 | `TypeScript` | Enterprise AI Platform with guardrails, MCP registry, gateway & orchestrator |
+| [**foryourhealth111-pixel/Vibe-Skills**](https://github.com/foryourhealth111-pixel/Vibe-Skills) | 3,891 | `Python` | Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench w... |
+| [**zhnt/loushang**](https://github.com/zhnt/loushang) | 2,113 | `Python` | AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool govern... |
+| [**DemonDamon/AgenticX**](https://github.com/DemonDamon/AgenticX) | 1,492 | `Python` | A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CL... |
+| [**proinsight-io/crewmeld**](https://github.com/proinsight-io/crewmeld) | 1,294 | `TypeScript` | CrewMeld — Enterprise AI Digital Workforce Platform. Manage AI employees like real team members. Visual SOP orchestra... |
 | [**AI-QL/tuui**](https://github.com/AI-QL/tuui) | 1,162 | `TypeScript` | A desktop MCP client designed as a tool unitary utility integration, accelerating AI adoption through the Model Conte... |
 | [**Zyrexnn/Cybermes**](https://github.com/Zyrexnn/Cybermes) | 1,124 | `Python` | Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered by Hermes Agent, specialized reasonin... |
 
@@ -221,8 +224,8 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**casdoor/casdoor**](https://github.com/casdoor/casdoor) | 15,160 | `Go` | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI ... |
-| [**InsForge/InsForge**](https://github.com/InsForge/InsForge) | 13,398 | `TypeScript` | The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, sto... |
+| [**casdoor/casdoor**](https://github.com/casdoor/casdoor) | 15,168 | `Go` | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI ... |
+| [**InsForge/InsForge**](https://github.com/InsForge/InsForge) | 13,405 | `TypeScript` | The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, sto... |
 
 ---
 
@@ -232,11 +235,11 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 | Repository | Stars | Language | Description |
 |-----------|-------|----------|-------------|
-| [**langfuse/langfuse**](https://github.com/langfuse/langfuse) | 39,016 | `TypeScript` | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on ... |
-| [**langwatch/langwatch**](https://github.com/langwatch/langwatch) | 5,097 | `TypeScript` | Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding ass... |
-| [**ascending-llc/jarvis-registry**](https://github.com/ascending-llc/jarvis-registry) | 4,513 | `Python` | Connect any AI copilot or autonomous agent to your enterprise tools — through a single, secure MCP/Agent gateway with... |
-| [**cpamp-hq/cpamp**](https://github.com/cpamp-hq/cpamp) | 4,170 | `Go` | Self-hosted AI gateway observability, token cost analytics, and operations control plane for CPA / CLIProxyAPI v8 — S... |
-| [**aklivity/zilla**](https://github.com/aklivity/zilla) | 1,671 | `Java` | 🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across... |
+| [**langfuse/langfuse**](https://github.com/langfuse/langfuse) | 39,050 | `TypeScript` | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on ... |
+| [**langwatch/langwatch**](https://github.com/langwatch/langwatch) | 5,101 | `TypeScript` | Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding ass... |
+| [**ascending-llc/jarvis-registry**](https://github.com/ascending-llc/jarvis-registry) | 4,525 | `Python` | Connect any AI copilot or autonomous agent to your enterprise tools — through a single, secure MCP/Agent gateway with... |
+| [**cpamp-hq/cpamp**](https://github.com/cpamp-hq/cpamp) | 4,171 | `Go` | Self-hosted AI gateway observability, token cost analytics, and operations control plane for CPA / CLIProxyAPI v8 — S... |
+| [**aklivity/zilla**](https://github.com/aklivity/zilla) | 1,672 | `Java` | 🦎 A lightweight, streaming-native, multi-protocol gateway for AI, APIs, and real-time data. Route LLM requests across... |
 | [**bricks-cloud/BricksLLM**](https://github.com/bricks-cloud/BricksLLM) | 1,235 | `Go` | 🔒 Enterprise-grade API gateway that helps you monitor and impose cost or rate limits per API key. Get fine-grained ac... |
 | [**jzyong/game-server**](https://github.com/jzyong/game-server) | 1,225 | `Java` | Distributed Java game server, including cluster management server, gateway server, hall server, game logic server, ba... |
 
@@ -253,25 +256,25 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 
 ## Stats
 
-- **Total repositories**: 141
+- **Total repositories**: 144
 - **Minimum stars**: 1,000
 - **Languages covered**: C, C++, Dart, F#, Go, HTML, Java, JavaScript, Jupyter Notebook, Lua, PowerShell, Python, Rust, Shell, Swift, TypeScript
-- **Last updated**: 2026-12-24
+- **Last updated**: 2026-12-25
 
 ### Top 10 by Stars
 
 | Rank | Repository | Stars |
 |------|-----------|-------|
-| 1 | [ollama/ollama](https://github.com/ollama/ollama) | 191,276 |
-| 2 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 101,525 |
-| 3 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99,520 |
-| 4 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 96,073 |
-| 5 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 68,590 |
-| 6 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,713 |
-| 7 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 54,154 |
-| 8 | [yetone/magpie](https://github.com/yetone/magpie) | 51,913 |
-| 9 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46,758 |
-| 10 | [Kong/kong](https://github.com/Kong/kong) | 44,544 |
+| 1 | [ollama/ollama](https://github.com/ollama/ollama) | 191,365 |
+| 2 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 101,788 |
+| 3 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99,572 |
+| 4 | [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | 96,330 |
+| 5 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | 68,907 |
+| 6 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 65,969 |
+| 7 | [QuantumNous/new-api](https://github.com/QuantumNous/new-api) | 54,217 |
+| 8 | [yetone/magpie](https://github.com/yetone/magpie) | 52,228 |
+| 9 | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | 46,811 |
+| 10 | [Kong/kong](https://github.com/Kong/kong) | 44,548 |
 
 ---
 
