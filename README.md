@@ -153,6 +153,7 @@ This list covers the full spectrum: from smart routers that choose the optimal m
 | [**huizhi-ai/AI-IAM**](https://github.com/huizhi-ai/AI-IAM) | 1,034 | `Java` | Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APIS... |
 | [**Azure-Samples/AI-Gateway**](https://github.com/Azure-Samples/AI-Gateway) | 1,021 | `Jupyter Notebook` | Labs to explore AI Models, MCP servers, and Agents with the AI Gateway powered by Azure API Management and Microsoft ... |
 | [**hex/claude-council**](https://github.com/hex/claude-council) | 1,009 | `Shell` | Claude Code plugin that asks several AI coding agents the same question and shows their answers side by side. Gemini,... |
+| [**AL-Global-Org/martllm-claude-plugin**](https://github.com/AL-Global-Org/martllm-claude-plugin) | 0 | `Shell` | Claude Code plugin for MartLLM: 287 image, 572 video, 74 music and 47 audio output models on one prepaid key, with the per-call price quoted first. Ships the MCP server config. |
 
 ---
 
